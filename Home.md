@@ -33,4 +33,5 @@ As we see, results are quite similar. This is because OpenCV is C++ library and 
 One more way to increase FPS to 11-12 on Raspberry is to use black-and-white camera mode. In such way we won't convert every frame to grayscale (it means, we don't need to use cvtColor() function) and do less computation with each frame. PiCamera module hasn't such function. 
 
 ## Demo
-Here is some demo   
+Here is some demo:
+[![Watch the video](https://www.youtube.com/upload_thumbnail?v=r683DKY_J2g&t=2)](https://youtu.be/r683DKY_J2g)  
